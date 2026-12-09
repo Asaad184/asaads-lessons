@@ -1,0 +1,1 @@
+Alle Dateien zusammen auf einen statischen Webhost hochladen; index.html ist der Einstieg. Lokale Lernfilme benötigen keine externen Dienste. Externe Links optional. Originale Funktionen und Datenstruktur übernommen. Keine kostenpflichtigen Dienste.
